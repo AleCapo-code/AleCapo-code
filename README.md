@@ -1,16 +1,52 @@
-## Hi there 👋
+# AleCapo-code 👋
 
-<!--
-**AleCapo-code/AleCapo-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my Github 🤗
 
-Here are some ideas to get you started:
+**Security Analyst Background | Python Automation | Security Tooling**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Exploring Python-based automation and log analysis projects for security operations.
+
+---
+
+## 🛠️ Focus Areas
+
+- Security Automation
+- Python Development
+- SOC & Detection Support
+- Log Analysis & Parsing
+
+---
+
+## 🚀 Projects
+
+🔐 **Failed Login Extractor**  
+Python utility for analyzing Linux authentication logs and identifying failed login / brute-force patterns  
+→ https://github.com/AleCapo-code/failed-login-extractor
+
+---
+
+## 🧰 Technologies
+
+**Languages:** Python, Bash  
+**Environment:** Linux, Git  
+**Focus:** SIEM • Log Analysis • Security Operations
+
+---
+
+## 🎯 Current Direction
+
+Expanding my Python security tooling portfolio with a focus on:
+
+- Automation
+- Detection engineering support
+- Investigation utilities
+
+---
+
+## 📫 Connect
+
+- GitHub: https://github.com/AleCapo-code
+
+---
+
+⭐ Thanks for visiting my profile
